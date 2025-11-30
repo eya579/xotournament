@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/light_blue">
+
+    <!-- Nom du jeu -->
+    <TextView
+        android:id="@+id/tvGameTitle"
+        android:layout_width="204dp"
+        android:layout_height="53dp"
+        android:layout_marginBottom="24dp"
+        android:text="Jeux X-O"
+        android:textColor="@color/blue"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <!-- RadioGroup -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choisir votre symbole :"
+        android:textSize="18sp"
+        android:textColor="@color/blue"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroupSymbol"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+        <RadioButton
+            android:id="@+id/radioX"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X"
+            android:textColor="@color/blue"
+            android:checked="true"
+            android:textSize="18sp"/>
+        <RadioButton
+            android:id="@+id/radioO"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="O"
+            android:textColor="@color/blue"
+            android:textSize="18sp"/>
+    </RadioGroup>
+
+    <!-- Spinner -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nombre de parties :"
+        android:textSize="18sp"
+        android:textColor="@color/blue"
+        android:layout_marginBottom="8dp"/>
+    <Spinner
+        android:id="@+id/spinnerNumGames"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Boutons -->
+    <Button
+        android:id="@+id/btnPlay"
+        android:layout_width="149dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/blue"
+        android:text="Jouer"
+        android:textColor="@color/button_text" />
+
+    <Button
+        android:id="@+id/btnRules"
+        android:layout_width="244dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/blue"
+        android:text="Principe du jeu"
+        android:textColor="@color/button_text" />
+
+    <Button
+        android:id="@+id/btnShowScores"
+        android:layout_width="310dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/blue"
+        android:text="Retrouver scores dernier tournoi"
+        android:textColor="@color/button_text" />
+
+</LinearLayout>
+
+

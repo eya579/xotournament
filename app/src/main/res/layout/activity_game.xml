@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/light_blue">
+
+    <!-- Numéro de la partie -->
+    <TextView
+        android:id="@+id/tvGameNumber"
+        android:layout_width="157dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Partie 1 / 5"
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Scores -->
+    <TextView
+        android:id="@+id/tvScores"
+        android:layout_width="341dp"
+        android:layout_height="45dp"
+        android:layout_marginBottom="24dp"
+        android:text="Score X: 0 | Score O: 0 | Parties nulles: 0"
+        android:textColor="@color/blue"
+        android:textSize="18sp" />
+
+    <!-- Grille 3x3 -->
+    <GridLayout
+        android:id="@+id/gridBoard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp">
+
+        <Button
+            android:id="@+id/btn0"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn4"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn5"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn6"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn7"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btn8"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:backgroundTint="@color/blue"
+            android:contentDescription="@string/app_name"
+            android:textColor="@color/button_text"
+            android:textSize="24sp" />
+    </GridLayout>
+
+</LinearLayout>
+
+

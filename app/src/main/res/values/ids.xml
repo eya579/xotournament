@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="txtTurn" type="id" />
+    <item name="txtScore" type="id" />
+    <item name="b22" type="id" />
+    <item name="b21" type="id" />
+    <item name="b20" type="id" />
+    <item name="b12" type="id" />
+    <item name="b11" type="id" />
+    <item name="b10" type="id" />
+    <item name="b02" type="id" />
+    <item name="b01" type="id" />
+    <item name="b00" type="id" />
+    <item name="rbX" type="id">4</item>
+</resources>
